@@ -56,12 +56,4 @@ Das war's! Im Wesentlichen verhält es sich wie bei einer frischen Installation,
 Die einzige Einschränkung ist, dass du die SIP-Funktion "Filesystem Protections" dauerhaft deaktiviert lassen musst, da die Signaturen der veränderten Dateien nicht mehr übereinstimmen.
 
 ## Fußnote
-### Es sei ausdrücklich darauf hingewiesen, dass Eingriffe in das System auf eigene Gefahr geschehen. Es ist ratsam, stets ein Backup bereitzuhalten oder das Verfahren zuerst auf einem Testsystem auszuprobieren. Es besteht keine Haftung für Datenverlust. Zudem kann es nach einem Systemupdate erforderlich sein, das Skript erneut auszuführen. Alternativ steht jetzt auch die App "De-Genderizer" zur Verfügung, um die Patching-Operationen direkt im laufenden System durchzuführen.
-
-# Es gibt jetzt auch eine App (De-Genderizer) um das Patchen aus dem laufenden System heraus vorzunehmen
-Hier kann man sie downloaden:
-
-https://speechman.github.io/back2normal/app/degenderizer.zip
-![image](https://github.com/Speechman/back2normal/assets/148591253/60b4cc7b-4a40-4608-921c-4aa93c9017a6)
-
-
+### Es sei ausdrücklich darauf hingewiesen, dass Eingriffe in das System auf eigene Gefahr geschehen. Es ist ratsam, stets ein Backup bereitzuhalten oder das Verfahren zuerst auf einem Testsystem auszuprobieren. Es besteht keine Haftung für Datenverlust. Zudem kann es nach einem Systemupdate erforderlich sein, das Skript erneut auszuführen.
